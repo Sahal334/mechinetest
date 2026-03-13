@@ -219,7 +219,7 @@ class _VerifyOtpScreenState extends State<VerifyOtpScreen> {
                                 }
                               },
                         style: ElevatedButton.styleFrom(
-                          backgroundColor: const Color(0xFF3C31CC),
+                          backgroundColor: const Color(0xFF312ECB),
                           shape: RoundedRectangleBorder(
                             borderRadius: BorderRadius.circular(10),
                           ),

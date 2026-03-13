@@ -138,7 +138,7 @@ class _NameInputScreenState extends State<NameInputScreen> {
                             : null,
                         style: ElevatedButton.styleFrom(
                           backgroundColor: _hasText
-                              ? const Color(0xFF3C31CC)
+                              ? const Color(0xFF312ECB)
                               : const Color(0xFF1E1966),
                           disabledBackgroundColor: const Color(0xFF1A1744),
                           shape: RoundedRectangleBorder(

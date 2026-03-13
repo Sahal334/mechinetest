@@ -75,7 +75,7 @@ class _MainScreenState extends State<MainScreen> {
         duration: const Duration(milliseconds: 200),
         padding: const EdgeInsets.all(12),
         decoration: BoxDecoration(
-          color: isActive ? const Color(0xFF3C31CC) : Colors.transparent,
+          color: isActive ? const Color(0xFF312ECB) : Colors.transparent,
           shape: BoxShape.circle,
         ),
         child: Icon(icon, color: isActive ? Colors.white : Colors.white70),
